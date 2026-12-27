@@ -24,7 +24,7 @@
     "split": {
         "enabled": true,
         "serial": {
-            "pin": "GP1"
+            "pin": "GP2"
         }
     },
     "ws2812": {
